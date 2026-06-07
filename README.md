@@ -1,1 +1,1 @@
-# Apex_task2
+This project is a simple Contact Form and To-Do List created using HTML, CSS, and JavaScript. It includes form validation, task management features, and a responsive design for different screen sizes.
